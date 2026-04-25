@@ -11,29 +11,15 @@ Shimizu, S., Hoyer, P. O., Hyvärinen, A., Kerminen, A. (2006). *A linear non-Ga
 
 <br>
 
-## Overview
 
-### LiNGAM algorithm
+
+## LiNGAM algorithm
+
+### Overview
 
 <img width="1143" height="404" alt="image" src="https://github.com/user-attachments/assets/d424483b-3725-4df5-846f-4aa29d78d031" />
 
 
-LiNGAM is a causal discovery method that recovers the full causal graph from purely observational data. Assuming **non-Gaussian noise** makes the causal direction uniquely identifiable, unlike in the Gaussian case where multiple causal graphs are consistent with the same data.
+LiNGAM is a **causal discovery method** that recovers the full causal graph from **purely observational data**, under the assumption of a linear combination of variables in an acyclic, causal structure, with no unobserved confounders, and with mutually independent, **non-Gaussian noise**. This makes the causal direction uniquely identifiable, unlike in the Gaussian case where multiple causal graphs are consistent with the same data. **ICA** recovers the unmixing matrix ${\color{#FF8000}\mathbf{W}} = {\color{olive}\mathbf{M}}^{-1}$, which, after permuting rows to non-zero diagonals, and then scaling to unit diagonals, yields ${\color{red}\hat{\mathbf{B}}} = \mathbf{I} - {\color{#FF8000}\mathbf{W}}$, the matrix of direct causal effects. A final permutation into strictly lower triangular form recovers the causal ordering and the full causal graph.
 
-The algorithm exploits this by framing causal discovery as an **Independent Component Analysis (ICA)** 
-problem. The observed variables **x** can be written as a linear mixture of independent non-Gaussian 
-noise terms **e**:
-
-$$\mathbf{x} = \mathbf{M}\mathbf{e}$$
-
-<img width="1972" height="668" alt="image" src="https://github.com/user-attachments/assets/e2d60e73-2d03-42cc-a43c-de0f2e8770ea" />
-
-<img width="968" height="397" alt="image" src="https://github.com/user-attachments/assets/53b527f8-0651-4f6f-9523-5f023edcc081" />
-
-<img width="964" height="387" alt="image" src="https://github.com/user-attachments/assets/2ccf5bcf-9631-4285-afd1-46ae3c3db095" />
-
-
-ICA recovers the unmixing matrix $\mathbf{W} = \mathbf{M}^{-1}$, which — after permuting rows to a 
-non-zero diagonal and scaling to unit diagonal — yields $\hat{\mathbf{B}} = \mathbf{I} - \mathbf{W}$, 
-the matrix of direct causal effects. A final permutation into strictly lower triangular form recovers 
-the causal ordering and the full causal graph.
+<br>
