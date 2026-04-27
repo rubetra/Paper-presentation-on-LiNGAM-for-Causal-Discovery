@@ -1,6 +1,6 @@
 # A Linear Non-Gaussian Acyclic Model (LiNGAM) for Causal Discovery
 
-> Paper presentation · Seminar in Representation Learning · ETH Zürich (Fall 2025)
+> Paper presentation · Seminar in Representation Learning with Dr. Julius von Kügelgen · ETH Zürich (Fall 2025)
 
 <br>
 
